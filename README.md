@@ -45,6 +45,7 @@ git push origin v1.0.0
 - **Multi-Device**: Responsive fluid gutters (`clamp(16px, 4vw, 64px)`), `100dvh` hero sizing, touch-friendly targets, safe-area insets for mobile WebViews, and `.layout-tv` D-pad focus rings.
 - **Plugin Support**: Pre-styled for **Media Bar** and **KefinTweaks** if installed.
 
+
 ## Optional: Remove Refresh White Flash
 Jellyfin Web loads Custom CSS asynchronously after React boots. If you use a reverse proxy (Nginx/Caddy), you can inject the dark background into `index.html`'s `<head>` so the first paint is `#141414`:
 
