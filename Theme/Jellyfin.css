@@ -6775,11 +6775,9 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
     transform-origin: right center;
 }
 
-.layout-tv :is(.emby-button, .MuiButton-root, .MuiIconButton-root, .listItem, a):focus-visible,
-.layout-tv .emby-button.show-focus:focus {
+.layout-tv :is(.emby-button, .MuiButton-root, .MuiIconButton-root, .listItem, a):focus-visible {
     outline: 3px solid #fff;
     outline-offset: 2px;
-    box-shadow: 0 0 0 5px rgb(229 9 20 / 0.45);
 }
 
 .layout-tv .mainDetailButtons {
