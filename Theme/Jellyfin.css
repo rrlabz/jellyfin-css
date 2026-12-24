@@ -6754,6 +6754,15 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
     --nf-hero-pad: 4vw;
 }
 
+.layout-tv body:not(:has(#itemDetailPage:not(.hide))) .backdropContainer {
+    display: none !important;
+}
+
+.layout-tv body:not(:has(#itemDetailPage:not(.hide))) .backgroundContainer.withBackdrop {
+    background-color: var(--nf-bg) !important;
+    background-image: none !important;
+}
+
 .layout-tv :is(.card-hoverable, .chapterCard):is(:focus, :focus-within) {
     z-index: 20;
     position: relative;
