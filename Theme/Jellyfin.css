@@ -6770,6 +6770,15 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
     animation: none;
 }
 
+@keyframes nf-tv-backdrop-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.layout-tv body:has(#itemDetailPage:not(.hide) .detailImageContainer :is(.portraitCard, .backdropCard)) .backdropContainer {
+    animation: nf-tv-backdrop-in 0.45s var(--nf-ease-out) 0.8s both;
+}
+
 .layout-tv body:not(:has(#itemDetailPage:not(.hide) .detailImageContainer :is(.portraitCard, .backdropCard))) .backdropContainer,
 .layout-tv .backdropContainer .backdropImageFadeOut {
     display: none !important;
