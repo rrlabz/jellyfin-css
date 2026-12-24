@@ -8,10 +8,10 @@ A Netflix-inspired dark theme for Jellyfin (Modern layout), built in pure CSS (`
 2. Paste the following at the top of the **Custom CSS** field:
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/rrlabz/jellyfin-css@v1.0.6/Theme/Jellyfin.css");
+@import url("https://cdn.jsdelivr.net/gh/rrlabz/jellyfin-css@v1.0.7/Theme/Jellyfin.css");
 ```
 
-*(Use `@main` instead of `@v1.0.6` if you always want the latest commit, though pinning a release tag is recommended for production.)*
+*(Use `@main` instead of `@v1.0.7` if you always want the latest commit, though pinning a release tag is recommended for production.)*
 
 3. Click **Save** and hard-refresh your browser (`Cmd + Shift + R` / `Ctrl + F5`).
 
@@ -30,10 +30,10 @@ Pushing any tag matching `v*` triggers `.github/workflows/release.yml` to create
 
 ```bash
 git add -A
-git commit -m "Release v1.0.6"
+git commit -m "Release v1.0.7"
 git push origin main
-git tag v1.0.6
-git push origin v1.0.6
+git tag v1.0.7
+git push origin v1.0.7
 ```
 
 ## Features
