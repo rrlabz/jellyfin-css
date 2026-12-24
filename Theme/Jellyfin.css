@@ -6760,9 +6760,14 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
 }
 
 :is(.layout-tv, .layout-mobile) #itemDetailPage .detailPageWrapperContainer::before,
-:is(.layout-tv, .layout-mobile) .skip-button {
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
+:is(.layout-tv, .layout-mobile) .skip-button,
+.layout-tv :is(.actionSheet, .MuiMenu-paper, .MuiPopover-paper, #slides-container .arrow) {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+}
+
+.layout-tv .card:has(> .cardBox > .cardScalable :is(.cardImageContainer > div:not([class]) > :is(span, img[style*="opacity: 0"]), .cardImageContainer.lazy-hidden)) :is(.cardPadder, .cardText) {
+    animation: none;
 }
 
 .layout-tv body:not(:has(#itemDetailPage:not(.hide) .detailImageContainer :is(.portraitCard, .backdropCard))) .backdropContainer,
@@ -6782,10 +6787,11 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
 
 .layout-tv :is(.card-hoverable, .chapterCard):is(:focus, :focus-within) .cardBox {
     transform: scale(1.06);
+    will-change: transform;
 }
 
 .layout-tv :is(.card-hoverable, .chapterCard):is(:focus, :focus-within) .cardScalable {
-    box-shadow: 0 0 0 3px #fff, 0 12px 28px rgb(0 0 0 / 0.85);
+    box-shadow: 0 0 0 3px #fff, 0 6px 16px rgb(0 0 0 / 0.7);
 }
 
 .layout-tv .itemsContainer > :is(.card-hoverable, .chapterCard):first-child:is(:focus, :focus-within) .cardBox {
