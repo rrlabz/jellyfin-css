@@ -6775,23 +6775,32 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
     transform-origin: right center;
 }
 
-.layout-tv :is(.emby-button, .MuiButton-root, .MuiIconButton-root, .listItem, a):focus-visible {
+.layout-tv :is(.emby-button, .MuiButton-root, .MuiIconButton-root, .listItem, a):focus-visible,
+.layout-tv .emby-button.show-focus:focus {
     outline: 3px solid #fff;
     outline-offset: 2px;
+    box-shadow: 0 0 0 5px rgb(229 9 20 / 0.45);
 }
 
 .layout-tv .mainDetailButtons {
     gap: 1em;
 }
 
-.layout-tv .mainDetailButtons .detailButton.show-focus:focus {
-    transform: scale(1.06);
+.layout-tv .mainDetailButtons .detailButton:not(.btnPlay):is(:focus, :focus-visible, .show-focus:focus) {
+    transform: scale(1.08);
+    border-color: #fff;
+    background: #fff;
+    color: #000;
+    outline: 0;
+    box-shadow: 0 0 0 3px var(--nf-red), 0 8px 20px rgb(0 0 0 / 0.75);
 }
 
-.layout-tv .mainDetailButtons .detailButton.btnPlay.show-focus:focus {
+.layout-tv .mainDetailButtons .detailButton.btnPlay:is(:focus, :focus-visible, .show-focus:focus) {
     transform: scale(1.04);
-    outline: 3px solid #fff;
-    outline-offset: 3px;
+    background: var(--nf-red);
+    color: #fff;
+    outline: 0;
+    box-shadow: 0 0 0 3px #fff, 0 8px 24px rgb(0 0 0 / 0.8);
 }
 
 /* ── Tablet & compact laptop viewports ───────────────────────────────────── */
