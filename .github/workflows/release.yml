@@ -21,7 +21,7 @@ jobs:
           fetch-depth: 0
 
       - name: Build minified CSS
-        run: npx --yes clean-css-cli -o Theme/Jellyfin.min.css Theme/Jellyfin.css
+        run: npx --yes esbuild Theme/Jellyfin.css --minify --outfile=Theme/Jellyfin.min.css
 
       - name: Create GitHub Release
         env:
