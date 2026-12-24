@@ -20,11 +20,14 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Build minified CSS
+        run: npx --yes clean-css-cli -o Theme/Jellyfin.min.css Theme/Jellyfin.css
+
       - name: Create GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" Theme/Jellyfin.css \
+          gh release create "${GITHUB_REF_NAME}" Theme/Jellyfin.css Theme/Jellyfin.min.css \
             --title "${GITHUB_REF_NAME}" \
             --generate-notes
 

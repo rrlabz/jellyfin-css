@@ -6752,6 +6752,17 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
 .layout-tv {
     --nf-gutter: max(4%, 2.5vw);
     --nf-hero-pad: 4vw;
+    --nf-hero-blur: 0px;
+}
+
+.layout-mobile {
+    --nf-hero-blur: 0px;
+}
+
+:is(.layout-tv, .layout-mobile) #itemDetailPage .detailPageWrapperContainer::before,
+:is(.layout-tv, .layout-mobile) .skip-button {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
 }
 
 .layout-tv body:not(:has(#itemDetailPage:not(.hide) .detailImageContainer :is(.portraitCard, .backdropCard))) .backdropContainer,
