@@ -6780,6 +6780,20 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
     outline-offset: 2px;
 }
 
+.layout-tv .mainDetailButtons {
+    gap: 1em;
+}
+
+.layout-tv .mainDetailButtons .detailButton.show-focus:focus {
+    transform: scale(1.06);
+}
+
+.layout-tv .mainDetailButtons .detailButton.btnPlay.show-focus:focus {
+    transform: scale(1.04);
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
 /* ── Tablet & compact laptop viewports ───────────────────────────────────── */
 
 @media (max-width: 64em) {
