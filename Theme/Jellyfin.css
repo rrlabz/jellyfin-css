@@ -6754,11 +6754,12 @@ body:has(#videoOsdPage:not(.hide)) .actionSheet.actionsheet-not-fullscreen {
     --nf-hero-pad: 4vw;
 }
 
-.layout-tv body:not(:has(#itemDetailPage:not(.hide))) .backdropContainer {
+.layout-tv body:not(:has(#itemDetailPage:not(.hide) .detailImageContainer :is(.portraitCard, .backdropCard))) .backdropContainer,
+.layout-tv .backdropContainer .backdropImageFadeOut {
     display: none !important;
 }
 
-.layout-tv body:not(:has(#itemDetailPage:not(.hide))) .backgroundContainer.withBackdrop {
+.layout-tv body:not(:has(#itemDetailPage:not(.hide) .detailImageContainer :is(.portraitCard, .backdropCard))) .backgroundContainer.withBackdrop {
     background-color: var(--nf-bg) !important;
     background-image: none !important;
 }
