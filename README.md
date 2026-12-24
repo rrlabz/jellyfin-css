@@ -18,10 +18,22 @@ A Netflix-inspired dark theme for Jellyfin (Modern layout), built in pure CSS (`
 > **Note:** `@import` requires this repository to be **public**. If you prefer not to use an external CDN, you can copy and paste the contents of `Theme/Jellyfin.css` directly into **Custom CSS** or self-host `Theme/Jellyfin.css` behind your reverse proxy.
 
 ### Updating & Releases
-- **Pinned releases**: Push a version tag (`git tag v1.0.0 && git push origin v1.0.0`) to automatically create a GitHub Release with `Theme/Jellyfin.css` attached, then update the version in your `@import` URL.
+- **Pinned releases**: Push a `v*` tag (see [Creating a Release](#creating-a-release-tagging)) to automatically create a GitHub Release with `Theme/Jellyfin.css` attached, then update the version in your `@import` URL.
 - **If using `@main`**: jsDelivr caches `@main` for several hours. After pushing changes, you can purge the cache at:
 ```
 https://purge.jsdelivr.net/gh/rrlabz/jellyfin-css@main/Theme/Jellyfin.css
+```
+
+## Creating a Release (Tagging)
+
+Pushing any tag matching `v*` triggers `.github/workflows/release.yml` to create a GitHub Release with auto-generated notes and `Theme/Jellyfin.css` attached:
+
+```bash
+git add -A
+git commit -m "Release v1.0.0"
+git push origin main
+git tag v1.0.0
+git push origin v1.0.0
 ```
 
 ## Features
