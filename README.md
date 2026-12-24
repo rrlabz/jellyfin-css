@@ -29,6 +29,7 @@ https://purge.jsdelivr.net/gh/rrlabz/jellyfin-css@main/Theme/Jellyfin.css
 Pushing any tag matching `v*` triggers `.github/workflows/release.yml` to create a GitHub Release with auto-generated notes and `Theme/Jellyfin.css` attached:
 
 ```bash
+git pull origin main
 git add -A
 git commit -m "Release v1.1.0"
 git push origin main
